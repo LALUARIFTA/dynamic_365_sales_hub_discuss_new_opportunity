@@ -2,14 +2,9 @@
 
 Template website frontend interaktif untuk **Microsoft Dynamics 365 Sales Hub (Call Intelligence & Activity Workspace)** berbasis HTML5, Tailwind CSS, dan Vanilla JavaScript. Dirancang sebagai static site tanpa proses build sehingga dapat langsung dijalankan secara lokal maupun dipublikasikan melalui **GitHub Pages** agar bisa diakses oleh siapa saja.
 
-![Preview Dynamic 365 Sales Hub](assets/img/preview.png)
+**[Buka demo Sales Hub](https://laluarifta.github.io/dynamic_365_sales_hub_discuss_new_opportunity/)** — pilih **Process** untuk melihat tahapan peluang penjualan.
 
-## Live Demo
-
-Setelah di-push ke GitHub dan GitHub Pages aktif:
-
-- **Repository:** `https://github.com/LALUARIFTA/dynamic_365_sales_hub_discuss_new_opportunity`
-- **GitHub Pages:** `https://laluarifta.github.io/dynamic_365_sales_hub_discuss_new_opportunity/`
+[![Preview Dynamic 365 Sales Hub](assets/img/preview.png)](https://laluarifta.github.io/dynamic_365_sales_hub_discuss_new_opportunity/)
 
 ## Struktur Folder
 
@@ -65,5 +60,5 @@ Karena seluruh aset bersifat statis, Anda dapat membukanya dengan salah satu car
 
 1. Push proyek ini ke repository GitHub Anda (`main` branch).
 2. Buka **Settings → Pages** di repository GitHub.
-3. Pada **Source**, pilih **GitHub Actions** (workflow `.github/workflows/deploy.yml` sudah tersedia) atau pilih **Deploy from a branch** (`main` / `root`).
+3. Pada **Source**, pilih **GitHub Actions**. Push ke `main` atau jalankan workflow **Deploy Static Site to GitHub Pages** dari tab **Actions**.
 4. Tunggu proses deploy selesai, lalu situs dapat diakses secara publik oleh semua orang.
