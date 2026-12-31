@@ -1,6 +1,6 @@
 # Dynamic 365 | Sales Hub — Discuss New Opportunity
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 Template website frontend interaktif untuk **Microsoft Dynamics 365 Sales Hub (Call Intelligence & Activity Workspace)** berbasis HTML5, Tailwind CSS, dan Vanilla JavaScript. Dirancang sebagai static site tanpa proses build sehingga dapat langsung dijalankan secara lokal maupun dipublikasikan melalui **GitHub Pages** agar bisa diakses oleh siapa saja.
 
